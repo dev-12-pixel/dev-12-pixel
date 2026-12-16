@@ -1,4 +1,4 @@
-Software developer working mainly in Python and TypeScript, on web applications, APIs and applied machine learning services.
+Software developer working mainly in Python and TypeScript, on web applications, APIs, applied machine learning and agentic AI systems.
 
 ## Selected work
 
@@ -13,12 +13,18 @@ Software developer working mainly in Python and TypeScript, on web applications,
 
 **Languages:** Python, TypeScript, JavaScript, Java, Ruby, SQL
 
+**AI and agents:** Agentic AI, RAG, MCP, LangChain, LangGraph, LangSmith, Langfuse, Claude Managed Agents, GitHub Copilot agents, Hermes Agent, Hyper Agent, Azure AI Foundry
+
 **Frontend:** React, Next.js, Vue, Gatsby, React Native (Expo), Tailwind CSS
 
 **Backend:** Django, FastAPI, Express, Ruby on Rails, Spring Boot
 
 **Databases:** PostgreSQL, MySQL, MongoDB, Redis, DuckDB, Chroma, Qdrant
 
-**Cloud and infrastructure:** Docker, Docker Compose, Netlify, Firebase, Cloudinary
+**Cloud and infrastructure:** AWS, Azure, GCP, Docker, Docker Compose, Netlify, Firebase, Cloudinary
 
-**Development tools:** Git, pytest, Vitest, Jest, RSpec, Ruff, ESLint
+**Observability:** Grafana, Kibana
+
+**Testing:** Unit testing, pytest, Vitest, Jest, RSpec
+
+**Development tools:** Git, Bitbucket, Ruff, ESLint
